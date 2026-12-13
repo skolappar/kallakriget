@@ -129,7 +129,7 @@ const POSTERS = {
       <text x="160" y="26" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Vi försvarar freden!</text>
       <g class="hot" data-hot="worker"><rect x="40" y="70" width="110" height="150" fill="transparent"/>
         <circle cx="95" cy="98" r="22" fill="#e9b98f"/><rect x="66" y="122" width="58" height="98" rx="12" fill="#c0392b"/>
-        <rect x="112" y="92" width="14" height="44" rx="7" fill="#c0392b" transform="rotate(-25 119 114)"/></g>
+        <path d="M114 134 L136 90" stroke="#c0392b" stroke-width="14" stroke-linecap="round"/><circle cx="138" cy="84" r="7" fill="#e9b98f"/></g>
       <g class="hot" data-hot="dove"><rect x="112" y="40" width="80" height="58" fill="transparent"/>
         <ellipse cx="150" cy="70" rx="26" ry="13" fill="#fff" stroke="#555" stroke-width="2"/><path d="M140 66 L128 46 L158 62 Z" fill="#fff" stroke="#555" stroke-width="2"/><circle cx="172" cy="66" r="2.5" fill="#333"/><path d="M176 68 l9 2 -9 3z" fill="#e0a030"/></g>
       <g class="hot" data-hot="bombs"><rect x="196" y="100" width="124" height="120" fill="transparent"/>
